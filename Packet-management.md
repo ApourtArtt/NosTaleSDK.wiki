@@ -1,5 +1,3 @@
-# Packet management
-
 It is useful for interacting with the server and adding functionnalities.\
 Example : there is no packet in game for changing map fog color.\
 If we want the server to set it to clients, we need the server to send the packet, and the client to handle it.\
