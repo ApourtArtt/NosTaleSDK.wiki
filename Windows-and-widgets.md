@@ -252,22 +252,21 @@ First, let's chose the images we want for each state:\
 ![image](https://user-images.githubusercontent.com/47370292/170873014-9272f6c0-7b15-4172-99cc-765cebe0a132.png)
 They are stored in `1593835780` and the image size is 512x512. We need to make the Paint technique in order to retrieve the image coordinates, and we are left with:
 ```cpp
-	return true;
-	TEWGraphicButtonWidget* button = new TEWGraphicButtonWidget(
-		form,
-		Border(30, 30, 90, 90),
-		Bgra(255, 255, 255, 255),
-		ImageData(1593835780, 512, 512, new PictureDisplayer({
-			PictureView(32, 2, 120, 200),
-			PictureView(176, 2, 158, 200),
-			PictureView(340, 2, 169, 200)
-		})),
-		ImagePadding(0, 0, 0, 0, 0, 0),
-		Callback(ratufuLeftClick, 0),
-		2, 3
-	);
-	form->addWidget(button);
-	button->setVisible(true);
+TEWGraphicButtonWidget* button = new TEWGraphicButtonWidget(
+  form,
+  Border(30, 30, 90, 90),
+  Bgra(255, 255, 255, 255),
+  ImageData(1593835780, 512, 512, new PictureDisplayer({
+    PictureView(32, 2, 120, 200),
+    PictureView(176, 2, 158, 200),
+    PictureView(340, 2, 169, 200)
+  })),
+  ImagePadding(0, 0, 0, 0, 0, 0),
+    Callback(ratufuLeftClick, 0),
+    2, 3
+  );
+form->addWidget(button);
+button->setVisible(true);
 ```
 
 You will not be able to compile because `ratufuLeftClick` does not exist. Let's create it.
@@ -300,3 +299,5 @@ If you need to have access to a member function or variable, you have multiple p
     std::function<...> name;
   }
   ```
+
+You can find the final result at the root of the project.
