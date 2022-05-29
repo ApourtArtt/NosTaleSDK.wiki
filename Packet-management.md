@@ -2,7 +2,18 @@ It is useful for interacting with the server and adding functionnalities.\
 Example : there is no packet in game for changing map fog color.\
 If we want the server to set it to clients, we need the server to send the packet, and the client to handle it.\
 Sending the packet from game server is out of scope of this documentation and not handled in the client modding project.\
-The only work required in the client modding project, is to handle the packet received by the game server.
+The only work required in the client modding project, is to handle the packet received by the game server.\
+Another scenario is: you created a widget and want to send a data to the server.\
+
+## How to send/receive a packet :
+
+```cpp
+// Send a packet (example: preq). It is the packet sent to trigger a portal (to change map)
+packetMng.Send("preq");
+
+// Receive a packet (example: gold)
+packetMng.Receive("gold 1500000 0");
+```
 
 ## How to read sent/received packets :
 
@@ -40,16 +51,6 @@ Example::on_PS_walk(std::string& Packet)
 {
     std::cout << "Sent: " << Packet << std::endl;
 }
-```
-
-## How to send/receive a packet :
-
-```cpp
-// Send a packet (example: preq). It is the packet sent to trigger a portal (to change map)
-packetMng.Send("preq");
-
-// Receive a packet (example: gold)
-packetMng.Receive("gold 1500000 0");
 ```
 
 ## A concrete example
