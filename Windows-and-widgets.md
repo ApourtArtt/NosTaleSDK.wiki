@@ -249,7 +249,7 @@ The usage is simple: `Callback(function, 0)` - Let's ignore the second argument 
 3) `NbUsablePictureViews`: This is the number of different images - even though it is technically wrong, you can assume it is the size of the `PictureDisplayer` (in `ImageData`) list - 3 in our case.
 
 First, let's chose the images we want for each state:\
-![image](https://user-images.githubusercontent.com/47370292/170873014-9272f6c0-7b15-4172-99cc-765cebe0a132.png)
+![image](https://user-images.githubusercontent.com/47370292/170873014-9272f6c0-7b15-4172-99cc-765cebe0a132.png)\
 They are stored in `1593835780` and the image size is 512x512. We need to make the Paint technique in order to retrieve the image coordinates, and we are left with:
 ```cpp
 TEWGraphicButtonWidget* button = new TEWGraphicButtonWidget(
