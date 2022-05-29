@@ -3,7 +3,7 @@ Example : there is no packet in game for changing map fog color.\
 If we want the server to set it to clients, we need the server to send the packet, and the client to handle it.\
 Sending the packet from game server is out of scope of this documentation and not handled in the client modding project.\
 The only work required in the client modding project, is to handle the packet received by the game server.\
-Another scenario is: you created a widget and want to send a data to the server.\
+Another scenario is: you created a widget and want to send a data to the server.
 
 ## How to send/receive a packet :
 
