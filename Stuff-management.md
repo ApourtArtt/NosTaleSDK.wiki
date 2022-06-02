@@ -1,12 +1,12 @@
-The Stuff Manager allows creating up to one rarity (Rarity 9) and as many upgrades as you want (you can have a sword 9+147, for example)
+The Stuff Manager allows creating up to one rarity (Rarity 9) and as many upgrades as you want (you can have a sword R9+147, for example)
 ![New glowing effect on weapon](https://user-images.githubusercontent.com/47370292/171753206-5de1648c-5bdc-472d-abf5-99ee2cbffc98.png)
 This is ugly and big, but at least you know what we are going to talk about.
 
 For the technical reason of why we are limited to rarity 9, basically it is caused by how the rarity and upgrade are retrieved from the eq packet it has no delimiter.\
-If we receive 107, we know it is 7+10 (put the last character first and add a '+' after it).
-If we receive 87, we know it is 7+8.
+If we receive 107, we know it is R7+10 (put the last character first and add a '+' after it).
+If we receive 87, we know it is R7+8.
 If rarity is now a 2 digits value, we can't know which part is the upgrade and which part is the rarity, example:
-If we receive 127, is it 7+12 or 27+1 ? We can't - that is why there is such a limitation.
+If we receive 127, is it R7+12 or R27+1 ? We can't - that is why there is such a limitation.
 
 This is fixable though, but will take a lot of time for a poor benefit. This is not a project, at least for now.
 
@@ -42,7 +42,7 @@ You will be able to compile, and... You have successfully created the rarity 9 w
 You will be quite disappointed by looking at the result in game: the result is clearly not what was showing the image from the start.\
 This is because the WeaponGlow has not been configured, yet.
 
-Note: I call "glow" the graphical result of a rarity and an upgrade. 7+8 has a special glow, 7+9 another, etc.
+Note: I call "glow" the graphical result of a rarity and an upgrade. R7+8 has a special glow, R7+9 another, etc.
 
 ## Add a glow to my rarity+upgrade
 WeaponGlow has some parameters, 6 to be precise:
