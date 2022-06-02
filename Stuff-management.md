@@ -1,6 +1,6 @@
 The Stuff Manager allows creating up to one rarity (Rarity 9) and as many upgrades as you want (you can have a sword 9+147, for example)
 ![New glowing effect on weapon](https://user-images.githubusercontent.com/47370292/171753206-5de1648c-5bdc-472d-abf5-99ee2cbffc98.png)
-This is ugly and big, but at least you know what we are going to talk.
+This is ugly and big, but at least you know what we are going to talk about.
 
 For the technical reason of why we are limited to rarity 9, basically it is caused by how the rarity and upgrade are retrieved from the eq packet it has no delimiter.\
 If we receive 107, we know it is 7+10 (put the last character first and add a '+' after it).
