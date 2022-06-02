@@ -99,3 +99,6 @@ The image you saw at the beginning was using this configuration:
 },
 ```
 And using a sword R9+100.
+
+# Armor
+Not yet implemented
