@@ -80,3 +80,8 @@ Here is the code fixed:
         }
 ```
 This way, we will always have the right groupOrder: 2 for the first character, 3 for the second.
+
+# Add the "REAL" mode
+In order to be able to use the REAL mode, you will have to implement two new packets:
+- `aa_st`: copy paste `st`, change the header for `aa_st`, and the arguments should be: `aa_st {currentHp} {maxHp} {currentMp} {maxMp}`
+- `aa_pst`: copy paste `pst`, change the header for `aa_pst`, and the arguments should be: `aa_pst {groupSlot} {currentHp} {maxHp} {currentMp} {maxMp}`
